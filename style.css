@@ -1,0 +1,62 @@
+.header{
+    background: linear-gradient(329deg,rgba(0, 0, 0, 1) 0%, rgba(148, 161, 153, 1) 6%, rgba(255, 255, 255, 1) 12%, rgba(255, 255, 255, 1) 88%, rgba(148, 161, 153, 1) 94%, rgba(0, 0, 0, 1) 100%) !important;
+}
+.footer{
+    background: linear-gradient(329deg,rgba(0, 0, 0, 1) 0%, rgba(148, 161, 153, 1) 6%, rgba(255, 255, 255, 1) 12%, rgba(255, 255, 255, 1) 88%, rgba(148, 161, 153, 1) 94%, rgba(0, 0, 0, 1) 100%)  !important;
+}
+h1{
+    margin-top: 1.68rem !important;
+    margin-left: 2vw
+}
+.responsive-img{
+    height: 20vh !important;
+}
+
+.parallax{
+    background-image: url(images/dark-grey-aesthetic.jpg);
+    height: 100%; 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card{
+    margin: 0 auto;
+}
+
+.img-circle{
+    border-radius: 10%;
+}
+
+
+.btn{
+    background-color: #546e7a;
+}
+.btn:active{
+    background-color: #546e7a;
+}
+.btn:focus{
+    background-color: #394a52;
+}
+
+.btn:hover{
+    background-color: white;
+    color: #546e7a;
+}
+.limit-parallax{
+    height : 15vh
+}
+
+.card-content{
+    border-radius: 10px !important;
+}
+.card{
+    border-radius: 10px !important;
+}
+
+.title{
+    font-size: 1.7rem !important;
+    font-weight: bold;
+}
+
